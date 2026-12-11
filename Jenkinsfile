@@ -1,10 +1,3 @@
-// Pipeline CI/CD service: gateway
-// Job Jenkins: "abl-gateway" (Pipeline script from SCM, branch main, path Jenkinsfile)
-//
-// docker-compose.yml sengaja TIDAK diubah: image dibangun dengan nama yang sudah
-// dipakai compose (abl_project-copy-api-gateway), lalu compose hanya menjalankan
-// container dari image tersebut (--no-build).
-
 pipeline {
   agent any
 
